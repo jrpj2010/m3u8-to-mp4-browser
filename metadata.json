@@ -1,0 +1,5 @@
+{
+  "name": "StreamForge - HLS to MP4 Converter",
+  "description": "A powerful client-side tool to convert .m3u8 HLS streams directly to .mp4 files within your browser using FFmpeg.wasm.",
+  "requestFramePermissions": []
+}
